@@ -14,5 +14,5 @@
     "@project-tharsis/claude-code-telegram-shared": "workspace:*",
     "zod": "4.6.7"
   },
-  "license": "Apache-2.0"
+  "license": "SEE LICENSE IN LICENSE"
 }
