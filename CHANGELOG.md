@@ -6,6 +6,10 @@ The project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+
+- Relicense future releases from Apache-2.0 to MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`) while keeping upstream third-party notices unchanged.
+
 ### Security
 
 - Upgrade `zod` from 3.25.76 to 4.6.7 in all three workspaces (GHSA-mrhx-c7xc-m3w5) and refresh the locked `body-parser` to 2.4.0 (GHSA-27r3-jxmh-p828), so `bun audit` is clean again. Hook contract schemas and their strict runtime validation are unchanged; the exported hook input types keep their previous optional-key shape.
