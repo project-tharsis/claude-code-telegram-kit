@@ -12,6 +12,7 @@ The project follows [Semantic Versioning](https://semver.org/).
 
 ### Security
 
+- Refresh the locked transitive `@hono/node-server` (`2.1.1` -> `2.1.6`, GHSA-rmxm-3fg6-px4f / GHSA-jpvv-r467-5p4w / GHSA-qv5m-9pm6-hqp3), `cross-spawn` (`7.0.6` -> `7.1.1`, GHSA-ghv9-86vm-4v8m / GHSA-m6qr-m48x-3xhh / GHSA-w3gc-668g-rf8f), and `hono` (`4.13.13` -> `4.13.16`, GHSA-4m76-xfj5-7975 / GHSA-h7mg-cq63-vhpq / GHSA-46wx-v44x-9hh2 / GHSA-4h7h-rv7c-7m2v / GHSA-3gg2-335m-rxc6) dependencies in `bun.lock` so `bun audit` passes cleanly.
 - Upgrade `zod` from 3.25.76 to 4.6.7 in all three workspaces (GHSA-mrhx-c7xc-m3w5) and refresh the locked `body-parser` to 2.4.0 (GHSA-27r3-jxmh-p828), so `bun audit` is clean again. Hook contract schemas and their strict runtime validation are unchanged; the exported hook input types keep their previous optional-key shape.
 - Align both MCP servers on TypeScript SDK 1.32.0 and refresh the locked `qs`, `ip-address`, `proxy-addr`, `fast-uri`, and `hono` dependencies to patched compatible versions. The workspace lockfile now matches both manifests for frozen installs.
 
